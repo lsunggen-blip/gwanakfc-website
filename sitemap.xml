@@ -1,15 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://gwanakfc.com/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://gwanakfc.com/llms.txt</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
+  <url><loc>https://gwanakfc.com/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://gwanakfc.com/hobby.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://gwanakfc.com/dongjak.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://gwanakfc.com/winter.html</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>
