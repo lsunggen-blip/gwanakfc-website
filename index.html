@@ -647,6 +647,20 @@
 .program-card.elite .program-top h4,.program-card.elite .program-top p.msg{color:#fff}
 .program-card.elite .program-top span{background:#e30022;color:#fff}
 @media(max-width:860px){.program-top p.msg{font-size:14.5px}}
+
+/* 반별 회비 (12/21) */
+.fees{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start}
+.fee{background:#fff;border:1px solid #d5e3db;border-radius:20px;padding:26px 26px 14px;color:var(--ink)}
+.fee h3{font-size:25px;letter-spacing:-.7px}.fee p{font-size:15.5px;color:#41534a;margin:4px 0 12px}
+.fee table{width:100%;min-width:0;box-shadow:none;border-radius:0;background:none;border:0;border-collapse:collapse}.fee caption{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.fee th,.fee td{border:0;border-top:1px solid #dfeae4;padding:14px 0;background:none;color:var(--ink);font-size:18px;text-align:left;font-weight:600}.fee td{text-align:right}.fee td b{font-size:23px;letter-spacing:-.5px;font-weight:900}
+.fee th small{display:block;font-size:14.5px;font-weight:600;color:var(--mint-d)}.fee .rule{border-top:1px solid #dfeae4;padding-top:14px;margin:0 0 12px;line-height:1.6}
+.fnote{margin-top:20px;font-size:16.5px;line-height:1.6;color:#41534a}.fnote a,.feelink a{font-weight:800;color:var(--mint-d);text-decoration:underline;text-underline-offset:4px}
+.feelink{margin-top:24px;font-size:18px}
+.recruit{margin-top:34px;background:var(--mint);border-radius:20px;padding:32px;color:var(--ink)}
+.recruit h3{font-size:26px;letter-spacing:-.8px;line-height:1.35;margin-bottom:10px}.recruit h3 span{display:inline-block;background:var(--ink);color:#fff;font-size:15px;letter-spacing:0;border-radius:8px;padding:4px 10px;vertical-align:middle}
+.recruit p{font-size:17px;line-height:1.7;max-width:46em;margin-bottom:12px}.recruit .nb{margin-top:6px}
+@media(max-width:860px){.fees{grid-template-columns:1fr;gap:14px}.fee{padding:20px 20px 8px}.fee h3{font-size:21px}.fee th,.fee td{padding:12px 0;font-size:17px}.recruit{padding:24px 20px}.recruit h3{font-size:21px}.recruit p{font-size:16px}.recruit .nb{width:100%}.feelink{font-size:16.5px}}
 </style></head>
 <body>
   <div id="editorBanner" class="editor-banner" style="display:none; text-align:center; background:#e74c3c; color:white; padding:10px;">관리자 모드가 켜졌습니다.</div>
@@ -701,6 +715,7 @@
         <a class="nc" href="#programs"><img src="assets/new-class-3.jpg" loading="lazy" alt="유니폼을 입은 관악FC U-12 초등부 선수들의 단체사진"><div><i>초등학생 선수</i><h3>관악FC U-12</h3><p>성적보다 성장. 대한축구협회 1종 등록팀에서 기본기부터 경기력까지 단계별로 키웁니다. 2027년 1월부터 월~금 16:00~18:00.</p><u>U-12 내용 보기</u></div></a>
         <a class="nc" href="#programs"><img src="assets/new-class-4.jpg" loading="lazy" alt="흰 유니폼을 입은 관악FC U-15 중등부 선수들의 단체사진"><div><i>중학생 선수</i><h3>관악FC U-15</h3><p>다음 무대를 준비하는 중등 선수반. 졸업생들이 서울 이랜드 FC U18, 경신고, 용문고, 숭실고 등으로 진학했습니다.</p><u>U-15 내용 보기</u></div></a>
       </div>
+      <p class="feelink"><a href="#fees">반별 회비 보기</a></p>
     </div></section>
     <section class="ns nv" id="class"><div class="container">
       <video id="classVideo" src="assets/new-class.mp4" poster="assets/new-reel.jpg" muted loop playsinline preload="none" aria-label="발바닥으로 공을 멈추는 취미반 수업 장면"></video>
@@ -725,6 +740,22 @@
 
     <!-- Content Sections Follow -->
     <section class="section gray" id="programs"><div class="container"><div class="section-header"><span class="eyebrow" id="programEyebrow">RECRUITMENT</span><h3 id="programTitle">연령별 모집 프로그램</h3><p id="programDesc">지에이스포츠(유아·초중등 취미반·대표반·성인반)와 관악FC(KFA 1종 초등 U-12·중등 U-15 선수반)를 연령과 목표에 맞게 운영합니다.</p></div><div class="program-grid" id="programsContainer"><article class="program-card"><div class="program-top"><span>유아 모집</span><h4>유치부</h4><p>놀이형 기초 과정</p></div><ul class="program-body"><li>공과 친해지기</li><li>기초 체력 · 균형 감각</li><li>즐거운 축구 습관</li></ul></article><article class="program-card"><div class="program-top"><span>지에이스포츠 · 초·중등</span><h4>지에이스포츠 취미반</h4><p>기초부터 즐기는 과정</p></div><ul class="program-body"><li>드리블 · 패스 · 슈팅</li><li>체력 · 순발력</li><li>야외 / 실내전용구장 선택</li></ul></article><article class="program-card"><div class="program-top"><span>기술 집중</span><h4>지에이스포츠 대표반</h4><p>개인기술 심화 과정</p></div><ul class="program-body"><li>1:1 돌파</li><li>볼 컨트롤</li><li>슈팅 정확도</li></ul></article><article class="program-card"><div class="program-top"><span>선수 지망 · KFA 1종</span><h4>선수반 U-12</h4><p>경기력 강화 과정</p></div><ul class="program-body"><li>포지션 이해</li><li>전술 · 경기 운영</li><li>공식 리그 및 대회 출전</li></ul></article><article class="program-card"><div class="program-top"><span>중등 선수 · KFA 1종</span><h4>U-15</h4><p>중등 선수 과정</p></div><ul class="program-body"><li>전술 이해</li><li>경기 적응 훈련</li><li>상급 학교 진학 준비</li></ul></article><article class="program-card"><div class="program-top"><span>지에이스포츠 · 성인 모집</span><h4>지에이스포츠 성인반</h4><p>생활 축구 과정</p></div><ul class="program-body"><li>기초부터 다시 시작</li><li>매월 1회 야외 경기</li><li>야간 실내구장 운영</li></ul></article></div></div></section>
+    <section class="ns nfee" id="fees" aria-label="반별 회비"><div class="container">
+      <h2>반별 회비</h2><p class="lead">주에 몇 번 오는지에 따라 한 달 회비가 다릅니다.</p>
+      <div class="fees">
+        <div class="fee"><h3>취미반</h3><p>지에이스포츠 · 즐겁게 배우는 반</p><table><caption>지에이스포츠 취미반 한 달 회비</caption>
+          <tr><th scope="row">주 1회</th><td>월 <b>10만원</b></td></tr><tr><th scope="row">주 2회</th><td>월 <b>19만원</b></td></tr></table></div>
+        <div class="fee"><h3>초등 선수반</h3><p>관악FC U-12 · 대한축구협회 1종 등록팀</p><table><caption>관악FC U-12 초등 선수반 한 달 회비</caption>
+          <tr><th scope="row">주 2회<small>3학년</small></th><td>월 <b>20만원</b></td></tr><tr><th scope="row">주 3회<small>3학년</small></th><td>월 <b>30만원</b></td></tr><tr><th scope="row">주 4회<small>3·4학년</small></th><td>월 <b>35만원</b></td></tr><tr><th scope="row">주 5회<small>3~6학년</small></th><td>월 <b>40만원</b></td></tr></table><p class="rule">3학년은 주 2~5회, 4학년은 주 4회나 5회 중에서 고릅니다. 5·6학년은 주 5회입니다. (2027년 기준 학년)</p></div>
+        <div class="fee"><h3>중등 선수반</h3><p>관악FC U-15 · 대한축구협회 1종 등록팀</p><table><caption>관악FC U-15 중등 선수반 한 달 회비</caption>
+          <tr><th scope="row">주 5회</th><td>월 <b>60만원</b></td></tr></table></div>
+      </div>
+      <p class="fnote">대표반·성인반 회비, 장학 혜택, 유니폼·차량 픽업·숙소 비용은 상담 때 안내해 드립니다. <a href="tel:070-4111-9696">070-4111-9696</a></p>
+      <div class="recruit"><h3>관악FC U-12 초등 선수반 3·4학년 모집 <span>2027년 기준</span></h3>
+        <p>2027년 새 학년 3·4학년(2018·2017년생, 지금 2·3학년)을 학년별로 4명씩 모집합니다. 훈련은 2027년 1월부터 월~금 16:00~18:00이고, 장소는 요일에 따라 관악2구민운동장, 낙성대, 관악1구민운동장입니다.</p>
+        <p><b>첫 일주일은 무료로 참여해 보세요.</b> 첫 주에는 시간 되는 대로 1~5회 골라 오시고, 등록할 때 3학년은 주 2~5회 중에서, 4학년은 주 4회나 5회 중에서 정합니다. 관악구·동작구 차량 픽업도 상담해 드립니다.</p>
+        <a class="nb nb-red" href="https://docs.google.com/forms/d/e/1FAIpQLScpun5GwGUFD9mzi__E5AOe2kMbumKl4KSjZC-cfhKWT63ejQ/viewform" target="_blank" rel="noopener">상담 신청하기</a></div>
+    </div></section>
     <section class="section gray" id="schedule"><div class="container"><div class="section-header"><span class="eyebrow" id="scheduleEyebrow">TRAINING SCHEDULE</span><h3 id="scheduleTitle">훈련 일정 및 픽업 안내</h3><p id="scheduleDesc">매일 14:00 ~ 22:00 운영하며, 각 반별 훈련 시간표에 맞춰 실내전용구장(은천로 149)·낙성대 전용구장·관악1구민운동장에서 진행됩니다. 차량 2대 운행으로 관악구·동작구 전 지역 픽업 상담이 가능합니다.</p></div><div class="schedule-wrap"><div><div class="mobile-scroll-hint">← 좌우로 밀어서 전체 일정을 확인하세요 →</div><div class="table-scroll"><table><thead><tr><th>구분</th><th>훈련 요일</th><th>훈련 시간</th><th>훈련 장소</th><th>픽업</th></tr></thead><tbody id="scheduleTableBody"><tr><td>관악FC 선수반 U-12 (1~6학년)</td><td>월 ~ 금 (학년별)</td><td>16:00 ~ 20:00</td><td>낙성대 · 관악1구민 야외구장</td><td>가능</td></tr><tr><td>관악FC U-15 중등선수반</td><td>월 ~ 금</td><td>18:00 ~ 20:00</td><td>야외 전용구장</td><td>가능</td></tr><tr><td>지에이스포츠 대표반</td><td>화 · 목</td><td>18:00 ~ 20:00</td><td>야외 전용구장</td><td>가능</td></tr><tr><td>지에이스포츠 유치부 · 초등 취미반</td><td>평일 / 주말</td><td>반별 시간표 운영 (14:00~20:00)</td><td>실내전용구장 / 야외구장</td><td>가능</td></tr><tr><td>지에이스포츠 중·고등 취미반</td><td>평일 / 주말</td><td>반별 시간표 운영 (19:00~22:00)</td><td>실내전용구장 / 야외구장</td><td>가능</td></tr><tr><td>지에이스포츠 성인반</td><td>월요일 야간</td><td>20:00 ~ 21:30</td><td>실내전용구장 (2호점)</td><td>—</td></tr></tbody></table></div><p class="schedule-foot">※ 일정은 대회·경기 사정에 따라 변동될 수 있습니다. 반 편성은 상담 후 확정됩니다.</p></div><div class="schedule-note"><h4 id="scheduleNoteTitle">안내 사항</h4><ul id="scheduleNotesList"><li>매일 14:00 ~ 22:00 운영 (각 반별 훈련 시간표 상이)</li><li>차량 2대 운행으로 관악구·동작구 전 지역 픽업 상담 가능</li><li>실내전용구장(Futsal Arena G) 보유로 우천 시 실내반 정상 수업</li></ul><a href="#contact" class="btn btn-primary" id="scheduleBtnText">상담 후 일정 확인</a></div></div></div></section>
     <section class="section" id="process"><div class="container"><div class="section-header"><span class="eyebrow" id="processEyebrow"></span><h3 id="processTitle"></h3><p id="processDesc"></p></div><div class="timeline" id="processContainer"></div></div></section>
   <section class="section" id="faq"><div class="container"><div class="section-header"><span class="eyebrow" id="faqEyebrow">FAQ</span><h3 id="faqTitle">자주 묻는 질문</h3><p id="faqDesc">관악FC · 지에이스포츠 브랜드 연계, 관악구·동작구 픽업, 운영시간, 상담 안내를 정리했습니다.</p></div><div class="faq-grid" id="faqContainer"><div class="faq-item"><h4>Q. 관악FC와 지에이스포츠(G.A SPORTS)는 같은 클럽인가요?</h4><p>A. 네, 하나의 통합 유소년·성인 축구 플랫폼입니다. 유아·초중등 취미반·대표반·성인반은 지에이스포츠(G.A SPORTS)로, 대한축구협회(KFA) 1종 초등 U-12·중등 U-15 선수반은 관악FC로 연계 운영합니다.</p></div><div class="faq-item"><h4>Q. 관악구·동작구 차량 픽업과 운영 시간은 어떻게 되나요?</h4><p>A. 매일 14:00 ~ 22:00 운영하며 각 반별 훈련 시간표에 따라 수업합니다. 전용 차량 2대를 운행하여 관악구·동작구 전 지역 픽업 상담이 가능합니다.</p></div><div class="faq-item"><h4>Q. 상담은 어떻게 신청하나요?</h4><p>A. 070-4111-9696으로 연락 주시면 아이에게 맞는 반과 시간을 상담해 드립니다.</p></div></div></div></section>
