@@ -1606,6 +1606,17 @@ function betterSchedule(){
     if(/선수반\s*[1-6]\s*~\s*[1-6]\s*학년/.test(d)){ if(!first){first=r;} else r.remove(); }
   });
   if(first){ first.cells[0].textContent='관악FC U-12 (초등 선수반)'; first.cells[1].textContent='월 ~ 금'; first.cells[2].textContent='16:00 ~ 18:00 (2027년 1월부터)'; }
+  /* 12/22 사장님 말씀: 수·금 20~21시는 중등부 실내 취미반, 중등 야외반은 토 12~14시. 대표반은 실내·야외 */
+  [].slice.call(b.querySelectorAll('tr')).forEach(function(r){
+    var d=(r.cells[0]||{}).textContent||'';
+    if(/대표반|스킬/.test(d) && r.cells[3]) r.cells[3].textContent='실내 · 야외';
+    if(/중등부.*취미반\s*\(야외\)/.test(d) && /수.*금/.test((r.cells[1]||{}).textContent||'') && !b.querySelector('tr[data-sat]')){
+      r.cells[0].textContent='중등부 지에이스포츠 취미반 (실내)'; r.cells[3].textContent='실내구장';
+      var n=r.cloneNode(true); n.setAttribute('data-sat','1');
+      n.cells[0].textContent='중등부 지에이스포츠 취미반 (야외)'; n.cells[1].textContent='토'; n.cells[2].textContent='12:00 ~ 14:00'; n.cells[3].textContent='야외 (장소는 따로 안내)'; if(n.cells[4]) n.cells[4].textContent='상담';
+      r.parentNode.insertBefore(n,r.nextSibling);
+    }
+  });
 }
 </script>
 </body>
