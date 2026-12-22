@@ -1610,6 +1610,8 @@ function betterSchedule(){
   [].slice.call(b.querySelectorAll('tr')).forEach(function(r){
     var d=(r.cells[0]||{}).textContent||'';
     if(/대표반|스킬/.test(d) && r.cells[3]) r.cells[3].textContent='실내 · 야외';
+    /* 12/22 사장님 답: 유아·초등 취미반 평일 시작은 14:00 */
+    if(/유치원.*초등부.*취미반/.test(d) && r.cells[2]) r.cells[2].innerHTML=r.cells[2].innerHTML.replace('평일 13:00','평일 14:00');
     if(/중등부.*취미반\s*\(야외\)/.test(d) && /수.*금/.test((r.cells[1]||{}).textContent||'') && !b.querySelector('tr[data-sat]')){
       r.cells[0].textContent='중등부 지에이스포츠 취미반 (실내)'; r.cells[3].textContent='실내구장';
       var n=r.cloneNode(true); n.setAttribute('data-sat','1');
