@@ -776,7 +776,7 @@ h2,h3,h4,.nh p,.lead{text-wrap:balance}
 .recruit summary:focus-visible,.contact-card summary:focus-visible,.cg summary:focus-visible,.notice-card summary:focus-visible{outline:3px solid #0b63ce;outline-offset:3px}
 .recruit{padding:26px 32px}.recruit summary{font-size:23px;font-weight:900;letter-spacing:-.6px;line-height:1.4}.recruit summary span{display:inline}.recruit[open] summary{margin-bottom:14px}
 .contact-card summary{font-size:22px;font-weight:800;color:var(--ink)}.contact-card[open] summary{margin-bottom:18px}
-.section .fold{margin-top:0}.fold .schedule-wrap,.fold .feature-grid,.fold .timeline,.fold .map-box{margin-top:22px;margin-bottom:0}.step{margin-bottom:28px!important}.nl .fold{margin-top:24px}.map-card .map-fold{margin-top:20px}.map-fold summary{border-top-color:var(--line);border-bottom:0;padding-bottom:0}#about .sto{margin-top:28px}
+.section .fold{margin-top:0}.fold .schedule-wrap,.fold .feature-grid,.fold .timeline,.fold .map-box{margin-top:22px;margin-bottom:0}.step{margin-bottom:28px!important}.nl .fold{margin-top:24px}.adm{display:block;margin:18px auto 0;min-height:44px;padding:0 20px;font:inherit;font-size:15px;font-weight:700;color:#dfe9e4;background:none;border:1px solid rgba(255,255,255,.35);border-radius:10px;cursor:pointer}.adm:focus-visible{outline:3px solid #ffd23f;outline-offset:3px}.map-card .map-fold{margin-top:20px}.map-fold summary{border-top-color:var(--line);border-bottom:0;padding-bottom:0}#about .sto{margin-top:28px}
 #coachesContainer{display:block}.cg{border-top:1px solid var(--line)}.cg summary{padding:20px 4px;font-size:20px;font-weight:800;color:var(--ink);letter-spacing:-.4px}.cg summary small{font-size:16px;font-weight:600;color:var(--body);margin-left:12px;letter-spacing:0}.cg .coach-grid{border:0;padding:4px 4px 28px}
 .notice-grid{grid-template-columns:1fr;gap:0;border-bottom:1px solid var(--line)}.notice-card{display:block;padding:0;border-top-color:var(--line)}.notice-card summary{padding:18px 4px}.notice-card summary>span{display:block}.notice-card summary small{display:block;font-size:15px;font-weight:700;color:var(--mint-d);margin-bottom:2px}.notice-card summary b{font-size:19px;line-height:1.45;color:var(--ink);letter-spacing:-.4px}.notice-card p{padding:0 4px 20px}
 #faqContainer:not(.open)>:nth-child(n+5){display:none}
@@ -976,17 +976,18 @@ if(/^(www\.)?gwanakfc\.com$/.test(location.hostname)){
                 
                 <p style="color:#4b5563;margin-bottom:10px"><strong>주소 안내</strong><br><span id="mapAddress">서울특별시 관악구 은천로 149 지층 (실내전용구장 Futsal Arena G · 2호점)</span></p>
                 <p style="color:#4b5563" id="mapDesc">3호점: 서울 관악구 은천로2길 35 4층 · 야외구장: 낙성대 축구전용구장(낙성대로 104) · 관악제1구민운동장(낙성대로 40). 방문 전 사전 연락 부탁드립니다.</p>
+                <p class="more-info" style="margin-top:14px"><a href="https://map.naver.com/p/entry/place/1921917272" target="_blank" rel="noopener">네이버 지도에서 보기</a></p>
                 <details class="fold map-fold" data-wide><summary>지도 보기</summary><div class="map-box" id="mapImage"></div></details>
             </div>
         </div>
     </section>
   </main>
 
-  <footer><div class="container"><div class="footer-grid"><div class="footer-brand"><h4 id="footerBrandTitle">관악FC · 지에이스포츠 (G.A SPORTS)</h4><p id="footerBrandDesc">관악구·동작구 대표 유소년·청소년·성인 축구 플랫폼.<br />유아·취미반·대표반·성인반은 지에이스포츠(G.A SPORTS), KFA 1종 초·중등 선수반은 관악FC로 연계 운영합니다.</p></div><div><div class="footer-title">바로가기</div><ul class="footer-links"><li><a href="/history.html">클럽 이야기</a></li><li><a href="#find">반 찾기</a></li><li><a href="#schedule">훈련일정</a></li><li><a href="#contact">입단상담</a></li><li><a href="https://blog.naver.com/caio1034" target="_blank" rel="noopener">공식 네이버 블로그</a></li></ul></div><div><div class="footer-title">운영 정보</div><ul class="footer-info"><li>주소: <span id="footerAddress">서울특별시 관악구 은천로 149 지층 (실내전용구장)</span></li><li>전화: <span id="footerPhone">070-4111-9696</span></li><li>이메일: <span id="footerEmail">lsunggen@gmail.com</span></li><li>운영시간: 평일 14:00 ~ 22:00 · 토·일 09:00 ~ 18:00 (반별 시간표 운영)</li><li class="kk">카카오톡 채널: <span id="footerKakao">관악FC · 지에이스포츠 (연동 준비 중)</span></li></ul></div></div><p style="margin-top:14px;font-size:13px;opacity:.75">이 홈페이지는 방문자 수를 알아보려고 구글 애널리틱스(쿠키)를 씁니다. 이름과 전화번호는 이 통계로 모으지 않습니다.</p><div class="footer-bottom" id="footerBottom">Copyright © 2026 관악FC · 지에이스포츠 (G.A SPORTS). All Rights Reserved.</div></div></footer>
+  <footer><div class="container"><div class="footer-grid"><div class="footer-brand"><h4 id="footerBrandTitle">관악FC · 지에이스포츠 (G.A SPORTS)</h4><p id="footerBrandDesc">관악구·동작구 대표 유소년·청소년·성인 축구 플랫폼.<br />유아·취미반·대표반·성인반은 지에이스포츠(G.A SPORTS), KFA 1종 초·중등 선수반은 관악FC로 연계 운영합니다.</p></div><div><div class="footer-title">바로가기</div><ul class="footer-links"><li><a href="/history.html">클럽 이야기</a></li><li><a href="#find">반 찾기</a></li><li><a href="#schedule">훈련일정</a></li><li><a href="#contact">입단상담</a></li><li><a href="https://blog.naver.com/caio1034" target="_blank" rel="noopener">공식 네이버 블로그</a></li></ul></div><div><div class="footer-title">운영 정보</div><ul class="footer-info"><li>주소: <span id="footerAddress">서울특별시 관악구 은천로 149 지층 (실내전용구장)</span></li><li>전화: <span id="footerPhone">070-4111-9696</span></li><li>이메일: <span id="footerEmail">lsunggen@gmail.com</span></li><li>운영시간: 평일 14:00 ~ 22:00 · 토·일 09:00 ~ 18:00 (반별 시간표 운영)</li><li class="kk">카카오톡 채널: <span id="footerKakao">관악FC · 지에이스포츠 (연동 준비 중)</span></li></ul></div></div><p style="margin-top:14px;font-size:13px;opacity:.75">이 홈페이지는 방문자 수를 알아보려고 구글 애널리틱스(쿠키)를 씁니다. 이름과 전화번호는 이 통계로 모으지 않습니다.</p><div class="footer-bottom" id="footerBottom">Copyright © 2026 관악FC · 지에이스포츠 (G.A SPORTS). All Rights Reserved.</div><button type="button" class="adm" id="adminToggle">관리자 로그인</button></div></footer>
 
   <div class="floating-bar"><a id="kakaoLinkFloating" href="#contact" class="floating-btn kakao">카카오톡 상담</a><a href="tel:070-4111-9696" class="floating-btn call">전화하기</a><a href="https://docs.google.com/forms/d/e/1FAIpQLScpun5GwGUFD9mzi__E5AOe2kMbumKl4KSjZC-cfhKWT63ejQ/viewform" target="_blank" rel="noopener" class="floating-btn primary">상담 신청하기</a></div>
 
-  <button class="admin-sys-btn" id="adminToggle" title="관리 센터 열기">⚙️</button>
+  
   <div class="admin-panel" id="adminPanel">
     <div class="admin-header">
       <h3>⚽ 관악FC 관리센터</h3>
@@ -1170,8 +1171,9 @@ if(/^(www\.)?gwanakfc\.com$/.test(location.hostname)){
         }
         faqContainer.innerHTML=faqList.map(f=>`<details class="faq-item"><summary>${f.question||''}</summary><p>${f.answer||''}</p></details>`).join('');
         
-        const mapAddr = data.text.mapAddress || '서울특별시 관악구';
-        document.getElementById('mapImage').innerHTML = `<iframe src="https://maps.google.com/maps?q=${encodeURIComponent(mapAddr)}&z=15&output=embed"></iframe>`;
+        /* 주소 칸에 2호점·3호점이 같이 적혀 있으면 지도가 못 찾으므로 첫 도로명 주소만 쓴다 */
+        const mapAddr = (String(data.text.mapAddress||'').match(/서울\S*\s+관악구\s+\S+로\S*\s+\d+(-\d+)?/)||['서울 관악구 은천로 149'])[0];
+        document.getElementById('mapImage').innerHTML = `<iframe src="https://maps.google.com/maps?q=${encodeURIComponent(mapAddr)}&hl=ko&z=17&output=embed" title="관악구 은천로 149 실내전용구장 지도"></iframe>`;
 
         if(window.lucide) lucide.createIcons();
       } catch(e) {
@@ -1182,6 +1184,8 @@ if(/^(www\.)?gwanakfc\.com$/.test(location.hostname)){
     /* Admin Panel Engine (Dynamic Renderer) */
     function initAdminPanel() {
       const toggle = document.getElementById('adminToggle');
+      /* 로그인 창이 숨겨진 관리 패널 안에 있으면 보이지 않으므로 밖으로 꺼낸다 */
+      document.body.appendChild(document.getElementById('authModal'));
       const panel = document.getElementById('adminPanel');
       const close = document.getElementById('adminClose');
       
